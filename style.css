@@ -1,0 +1,392 @@
+*{
+              margin: 0px;
+              padding: 0px;
+              box-sizing:border-box;
+              font-family: sans-serif;
+}
+nav{
+              background-color:#555;
+              padding: 16px 80px;
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+}
+.logo{
+              font-size: 35px;
+              color:aqua ;
+              font-weight: bold;
+}
+span{
+              color: black;
+}
+ul{
+              list-style: none;
+}
+ul li {
+              display: inline;
+              margin-right: 20px ;
+              
+}
+ul li a{
+        text-decoration: none;   
+        color:black;  
+        font-size: 25px; 
+        font-weight: bold;
+}
+
+ul li a i{
+          margin-right: 5px;  
+          color: aqua;  
+}
+ul li a:hover{
+              color: darkturquoise;
+              transition: o.2s ease;
+}
+.submit-btn {   margin: 10px;
+              padding: 3px 7px;
+              background-color: aqua;
+              color: black;
+              font-size: 20px;
+              font-weight:bold;
+              cursor: pointer;
+              border: none;
+              border-radius: 5px;
+}
+.submit-btn:hover{
+            opacity: 75%;
+}
+
+h1{ 
+              margin-top: 10px;
+              color: white;
+              text-align: center;
+              padding-top: 32px;
+              font-size: 100px;
+              font-family: Arial, sans-serif;
+              text-transform:uppercase ;
+              background-image: linear-gradient(-225deg,#00ffff 0%,#5f9ea0 33%,#20b2aa 67%,#00bfff 100%);
+              background-size: auto auto;
+              background-clip:  border-box;
+              background-size: 200% auto;
+              background-clip: text;
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+              animation:textclip 2s linear infinite ;
+}
+@keyframes textclip{
+            to{
+              background-position:200% center;
+            }  
+}
+button{
+
+      padding: 10px 15px; 
+      font-size: 15px; 
+      border-radius: 15px;   
+      font-family: Arial, sans-serif;  
+      font-weight:bold;
+      display:fixed;
+      margin:0 auto ;
+      background-color: aqua;
+      border-color: black;
+      margin-left: 680px;
+
+}
+button:hover {
+              opacity: 70%;
+              cursor: pointer;          
+}
+#mission{
+           margin-top: 200px; 
+           padding-top:25px ;  
+           padding-bottom: 25px;
+           background-color: #555;
+
+}
+#mission .title{
+              font-size: 75px;
+              font-weight: bold;
+              text-align: center;
+              color:aqua;
+              margin-top: 20px;
+
+}
+hr{
+              background-color: black;
+              height: 3px;
+              border: none;
+              margin-top: 40px;
+}
+
+ #mission .text{
+              color:aqua;
+              text-align: center;
+              font-size: 20;
+              padding:30px 154;
+              line-height: 2;
+              font-family: Arial, sans-serif;
+              margin-top: 20px;
+
+ }      
+#mission .njx{
+               color:aqua;
+              text-align: center;
+              font-size: 20;
+              padding:30px 154;
+              line-height: 2;
+              font-family: Arial, sans-serif;
+              margin-top: 25px;
+
+}
+#footer{
+              padding-bottom: 32px;
+              background-color: black;
+              border-top: 1px solid,white;
+              text-align: center;
+              display: flex;
+              flex-direction: column;
+              
+}
+#footer .title{
+              font-size: 40px;
+              font-family: Arial, sans-serif;
+              margin-top: 50px;
+              color: white;
+}
+#footer .text{
+              font-size: 15px;
+              font-family: Arial, sans-serif;
+              margin: 0 25%;
+              line-height: 2;
+              margin-top: 35px;
+              color: white;
+}
+#footer.social{
+              padding-top: 15px;
+              margin-right: 30px;
+}
+#footer.social a{
+              margin-top: 30px;
+              background-color: black !important;
+}
+
+.page-content{
+              color:aqua;
+              text-align: center;
+              padding: 60px 25px;
+              margin-right: 30px;
+
+}
+
+.page-content p{
+     margin-top: 40px;
+}
+                 .contact-container{
+                            padding: 20px;
+                            margin-top: 50px;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            text-align: center;
+                            width: 100%;
+                            height: 100%;
+                            max-width: 900px;
+                            margin-left: 250px;
+                 }
+                 .contact-card{
+                         display: flex;
+                         background: linear-gradient(white);
+                         border-radius: 12px;
+                         box-shadow:0px  5px 15px rgba(0,0,0,0.05);
+                         height:450px ;
+                         overflow: hidden;
+                 }
+                 .form-section{
+                            flex: 1;
+                            padding: 25px;
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: center;
+                 }
+                 .form-header{
+                      color: black;  
+                      font-size:16px ;  }
+                 .form-header h2{
+                       color: #000;
+                       font-weight: bold;
+                       font-size: 35px;
+                       margin-left: 50px;
+                       padding: 5px 10px; 
+                       margin-top: 25px;
+                 }  
+                   .form-header p{
+                            font-size: 20px;
+                            margin-bottom: 25px;
+                   }                
+                 .form-group{
+                            margin-bottom: 15px;
+                 }
+                 .form-group label {
+                            display: block;
+                            margin-bottom: 8px;
+                            font-size:500;
+                            font-weight:bold;
+                 }
+                 .form-control{
+                       width: 100%;  
+                       padding: 8px 15px;   
+                       border:1px solid #000;
+                       border-radius: 6px;
+                       font-size: 15px;
+                 }
+                 .submit-btn{
+                            background-color:aqua;
+                            color:black;
+                            border: none;
+                            padding: 8px 15px;
+                            border-radius: 10px;
+                            font-size: 16px;
+                            cursor:pointer;
+                            transition: all 0.2;
+                            text-align: center;}
+
+                 .submit-btn:hover{
+                            background-color:#5f9ea0;
+                 }
+                 .info-section{
+                         flex: 1;   
+                         padding: 25px;
+                         background:linear-gradient(#555,#5f9ea0,black);
+                         color: black;
+                         display: flex;
+                         flex-direction: column;
+                         justify-content: center;
+                 }
+                 .info-header{
+                            margin-bottom: 25px;
+                 }
+                 .info-header h2 {
+                            font-size: 25px;
+                            margin-bottom: 10px;
+                 }
+                 .info-header p{
+                         font-size: 16px;   
+                 }
+                 .contact{
+                         margin-bottom: 10px;  
+                 }
+                 .contact-item{
+                            display: flex;
+                            align-items: center;
+                            margin-bottom: 15px;
+                            font-size: 15px;
+                 }
+                 .contact-icon{
+                            margin-right: 15px;
+                            color:#00ffff;
+                 }
+                 .contact-details{
+                            color:black;
+                            text-decoration: none;
+                            transition: ALL 0.2s;
+                            font-size: 15px;
+                            font-weight: 700;
+                          
+                 }
+                 .contact-details a{
+                            color: #000;
+                 }
+                 .contact-details a:hover{
+                            text-decoration: underline;
+                 }
+                 .social-links{
+                           display: flex; 
+                           gap:8px;
+                 }
+                 .social-links i{
+                            color:black;
+                 }
+                 .social-links i:hover{
+                            transform: translateY(-2px);
+                 }
+                 @media (max-width:768px){
+                            .contact-card{
+                                          height: auto;
+                                          flex-direction: column;
+                            }
+                 }
+
+
+               .faq-section{
+                          width: 800px;
+                          margin: 50px auto;
+                          padding: 20px;
+                          background-color:aqua ;
+                          border-radius: 10px;
+                          box-shadow: #000;
+                          margin-top: 150px;
+                          justify-content: center;
+
+               }
+               .faq-section h2 {
+                font-size: 2rem;
+                margin: 0 0 20px;
+                color: #000;
+                text-align: center;
+                font-weight: bold;
+               }
+               .faq-container{
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+
+               }
+               .faq-item{
+                border: 1px solid white;
+                border-radius: 5px;
+                overflow: hidden;
+                transition: all 0.3s ease;
+               }
+               .faq-item[open]{
+                border-color: #555;
+               }
+               .faq-question{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px;
+                font-size: 1.1rem;
+                color: #000;
+                cursor: pointer;
+                background: #20b2aa;
+                transition: background 0.3s ease;
+               }
+               .faq-question:hover{
+                background:#555;
+               }
+               .faq-question i{
+                font-size: 1rem;
+                transition: transform 0.3 ease ;
+               }
+               .faq-item[open] .faq-question i {
+                transform: rotate(180deg);
+               }
+               .faq-answer {
+                padding: 15px;
+                font-size: 10px;
+                color:black;
+                background:white;
+                margin-top: 2px;
+
+               }
+               .heading{
+                width: 90%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                text-align: center;
+                margin: 20px auto;
+               }
+               
